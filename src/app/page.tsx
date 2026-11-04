@@ -8,6 +8,7 @@ import { GlobeIcon, MailIcon, PhoneIcon } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { RESUME_DATA } from "@/data/resume-data";
 import { ProjectCard } from "@/components/project-card";
+import { PortfolioGallery } from "@/components/portfolio-gallery";
 
 export const metadata: Metadata = {
   title: `${RESUME_DATA.name} | ${RESUME_DATA.about}`,
@@ -188,6 +189,11 @@ export default function Page() {
               );
             })}
           </div>
+        </Section>
+
+        <Section className="print-force-new-page">
+          <h2 className="text-xl font-bold">Portfolio</h2>
+          <PortfolioGallery items={RESUME_DATA.portfolio} />
         </Section>
       </section>
 

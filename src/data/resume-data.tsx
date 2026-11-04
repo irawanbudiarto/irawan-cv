@@ -1,4 +1,9 @@
 import { Ieraone } from "@/images/logos";
+import PortfolioCover from "@/images/portfolio/01-cover.jpg";
+import PortfolioIkj from "@/images/portfolio/02-ikj.jpg";
+import PortfolioIkjLembaga from "@/images/portfolio/03-ikj-lembaga-prodi.jpg";
+import PortfolioApps1 from "@/images/portfolio/04-aplikasi.jpg";
+import PortfolioApps2 from "@/images/portfolio/05-aplikasi.jpg";
 import { GitHubIcon, LinkedInIcon, XIcon } from "@/components/icons";
 
 export const RESUME_DATA = {
@@ -6,9 +11,9 @@ export const RESUME_DATA = {
   initials: "IB",
   location: "Jakarta, Indonesia",
   locationLink: "https://maps.app.goo.gl/YiRLdwRNRQtiiEvR8",
-  about: "React Native Specialist",
+  about: "Hybrid Mobile App (React Native) & Frontend Web Developer",
   summary:
-    "Mobile App Developer with over 4 years of experience, specializing in the creation of dynamic apps using React Native. I am interested in joining a team of talented developers to help build world-class mobile apps.",
+    "Software developer with over 6 years of experience building hybrid mobile apps with React Native, from development through App Store and Play Store release. Since 2024 I have also built frontend web applications with React and Next.js. I am interested in joining a team of talented developers to build high-quality mobile and web products.",
   avatarUrl: "https://avatars.githubusercontent.com/u/34003625?v=4",
   personalWebsiteUrl: "#",
   contact: {
@@ -38,15 +43,26 @@ export const RESUME_DATA = {
   ],
   work: [
     {
+      company: "Rektorat Institut Kesenian Jakarta (IKJ)",
+      link: "https://ikj.ac.id/",
+      badges: ["Freelance"],
+      title: "Frontend Web Developer",
+      logo: Ieraone,
+      start: "June 2026",
+      end: null,
+      description:
+        "Develop the official website of the Rektorat of Institut Kesenian Jakarta (ikj.ac.id) as a freelance frontend developer. Tech: React, Next.js, TypeScript.",
+    },
+    {
       company: "PT. Bintang Data Prima Inovasi (HITZTAR)",
       link: "https://www.hitztar.com/",
       badges: ["Jakarta, Indonesia"],
       title: "Senior Mobile App Developer",
       logo: Ieraone,
-      start: "Jul 2023",
-      end: null,
+      start: "July 2023",
+      end: "June 2026",
       description:
-        "Lead the end-to-end development of Hitztar, an innovative social networking platform connecting talents and entertainers. Implemented real-time messaging, video streaming, and social interactions. Successfully deployed to iOS, Android, and Huawei stores. Tech: React Native, TypeScript, Redux Toolkit, Firebase.",
+        "Led end-to-end React Native development of Hitztar, a social networking platform connecting talents and entertainers, with real-time messaging, video streaming, and social features, released to the App Store and Play Store. From June 2025 to June 2026, built PoliceTube (policetube.com): the React Native mobile app, released to the App Store and Play Store, and the Next.js website. Tech: React Native, Next.js, TypeScript, Redux Toolkit, Firebase.",
     },
     {
       company: "PT. Kreasinet Indo Mandiri (KBL)",
@@ -87,27 +103,20 @@ export const RESUME_DATA = {
       badges: ["Jakarta, Indonesia"],
       title: "Mobile App Developer",
       logo: Ieraone,
-      start: "March 2020",
+      start: "April 2020",
       end: "March 2021",
       description:
         "Built core fintech app features including secure authentication. Ensured compliance with banking security standards. Tech: React Native, Secure Storage, Biometric Auth.",
     },
-    {
-      company: "Freelance & Early Career Projects",
-      link: "#",
-      badges: ["Freelance"],
-      title: "Mobile App Developer, Jakarta, Indonesia",
-      logo: Ieraone,
-      start: "2019",
-      end: "February 2020",
-      description:
-        "Launched professional career building custom mobile applications for various clients and startups. Gained foundational expertise in React Native development, UI/UX implementation, and client communication. Developed applications ranging from food delivery, education platforms, to business management tools. Established strong foundation in mobile development best practices, version control (Git), and agile methodologies. Technologies: React Native, JavaScript, RESTful API, Firebase.",
-    },
   ],
   skills: [
     "React Native",
+    "Hybrid Mobile App Development (iOS & Android)",
+    "React.js",
+    "Next.js",
     "TypeScript",
     "JavaScript (ES6+)",
+    "HTML5 & CSS3",
     "Redux & Redux Toolkit",
     "React Navigation",
     "RESTful API Integration",
@@ -146,6 +155,28 @@ export const RESUME_DATA = {
       link: {
         label: "hitztar.com",
         href: "https://hitztar.com/",
+      },
+    },
+    {
+      title: "PoliceTube",
+      techStack: ["React Native", "Next.js", "TypeScript", "Video Streaming"],
+      description:
+        "Video platform with a React Native mobile app released to the App Store and Play Store, plus a Next.js website (2025–2026).",
+      logo: Ieraone,
+      link: {
+        label: "Google Play",
+        href: "https://play.google.com/store/apps/details?id=com.policetube",
+      },
+    },
+    {
+      title: "IKJ Rektorat Website",
+      techStack: ["React", "Next.js", "TypeScript"],
+      description:
+        "Official website of the Rektorat of Institut Kesenian Jakarta, built as a freelance frontend project.",
+      logo: Ieraone,
+      link: {
+        label: "ikj.ac.id",
+        href: "https://ikj.ac.id/",
       },
     },
     {
@@ -249,6 +280,33 @@ export const RESUME_DATA = {
         label: "moxa.id",
         href: "https://www.moxa.id/",
       },
+    },
+  ],
+  portfolio: [
+    {
+      title: "Portfolio Overview",
+      caption: "Websites, mobile apps, and custom software",
+      image: PortfolioCover,
+    },
+    {
+      title: "Institut Kesenian Jakarta",
+      caption: "Campus website, Admin Panel / CMS, LPM IKJ",
+      image: PortfolioIkj,
+    },
+    {
+      title: "IKJ Institutions & Study Programs",
+      caption: "LPI IKJ, S1 Film & Television, D3 Film & TV Production",
+      image: PortfolioIkjLembaga,
+    },
+    {
+      title: "Apps & Platforms",
+      caption: "Hitztar, Moxa, Foodev",
+      image: PortfolioApps1,
+    },
+    {
+      title: "Apps & Platforms",
+      caption: "GooHalal, KBL Performing Arts, Cube",
+      image: PortfolioApps2,
     },
   ],
 } as const;
