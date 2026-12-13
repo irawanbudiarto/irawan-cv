@@ -4,21 +4,22 @@ import PortfolioIkj from "@/images/portfolio/02-ikj.jpg";
 import PortfolioIkjLembaga from "@/images/portfolio/03-ikj-lembaga-prodi.jpg";
 import PortfolioApps1 from "@/images/portfolio/04-aplikasi.jpg";
 import PortfolioApps2 from "@/images/portfolio/05-aplikasi.jpg";
-import { GitHubIcon, LinkedInIcon, XIcon } from "@/components/icons";
+import { GitHubIcon, LinkedInIcon } from "@/components/icons";
 
 export const RESUME_DATA = {
   name: "Irawan Budiarto",
   initials: "IB",
   location: "Jakarta, Indonesia",
   locationLink: "https://maps.app.goo.gl/YiRLdwRNRQtiiEvR8",
-  about: "Hybrid Mobile App (React Native) & Frontend Web Developer",
+  about: "Senior React Native Developer",
+  headline: "Senior React Native Developer | React & Next.js Frontend",
+  relocation: "Open to relocation",
   summary:
-    "Software developer with over 6 years of experience building hybrid mobile apps with React Native, from development through App Store and Play Store release. Since 2024 I have also built frontend web applications with React and Next.js. I am interested in joining a team of talented developers to build high-quality mobile and web products.",
+    "Senior React Native Developer with 6+ years of experience building, maintaining and releasing production React Native apps for iOS and Android since 2020, keeping up with the platform through the New Architecture. Strong in TypeScript, JavaScript, React hooks and component design, Redux Toolkit and Context API, React Navigation and deep linking, REST API and third-party SDK integration, runtime permissions, native modules, performance optimization, testing and App Store / Google Play releases. Also builds web frontends with React and Next.js. Experienced in agile, cross-functional teams working with product owners, designers, backend engineers and QA.",
   avatarUrl: "https://avatars.githubusercontent.com/u/34003625?v=4",
-  personalWebsiteUrl: "#",
+  personalWebsiteUrl: "https://irawan-cv.vercel.app",
   contact: {
     email: "irawanbudiarto96@gmail.com",
-    tel: "+6287886791512",
     social: [
       {
         name: "GitHub",
@@ -34,123 +35,206 @@ export const RESUME_DATA = {
   },
   education: [
     {
-      school: "Mercu Buana University",
-      degree:
-        "Bachelor's Degree in Computer Science, specializing in Information Systems",
+      school: "Mercu Buana University, Jakarta",
+      degree: "Bachelor of Computer Science (Information Systems)",
       start: "2015",
       end: "2019",
     },
   ],
+  languages: [
+    { name: "Indonesian", level: "Native" },
+    {
+      name: "English",
+      level: "Working proficiency, used daily for technical work",
+    },
+  ],
   work: [
     {
-      company: "Rektorat Institut Kesenian Jakarta (IKJ)",
+      company: "Rektorat, Institut Kesenian Jakarta (IKJ)",
       link: "https://ikj.ac.id/",
-      badges: ["Freelance"],
-      title: "Frontend Web Developer",
+      badges: [],
+      title: "Freelance Frontend Web Developer",
       logo: Ieraone,
-      start: "June 2026",
+      start: "Jun 2026",
       end: null,
       description:
-        "Develop the official website of the Rektorat of Institut Kesenian Jakarta (ikj.ac.id) as a freelance frontend developer. Tech: React, Next.js, TypeScript.",
+        "Build the official Rektorat website (ikj.ac.id) with React, Next.js and TypeScript.",
+      highlights: [
+        "Build the official Rektorat website (ikj.ac.id) with React, Next.js and TypeScript, turning designs into responsive, accessible pages and reusable components.",
+      ],
     },
     {
       company: "PT. Bintang Data Prima Inovasi (HITZTAR)",
       link: "https://www.hitztar.com/",
-      badges: ["Jakarta, Indonesia"],
+      badges: ["Jakarta"],
       title: "Senior Mobile App Developer",
       logo: Ieraone,
-      start: "July 2023",
-      end: "June 2026",
+      start: "Jul 2023",
+      end: "Jun 2026",
       description:
-        "Led end-to-end React Native development of Hitztar, a social networking platform connecting talents and entertainers, with real-time messaging, video streaming, and social features, released to the App Store and Play Store. From June 2025 to June 2026, built PoliceTube (policetube.com): the React Native mobile app, released to the App Store and Play Store, and the Next.js website. Tech: React Native, Next.js, TypeScript, Redux Toolkit, Firebase.",
+        "Led React Native development of Hitztar and built PoliceTube (React Native app and Next.js website).",
+      highlights: [
+        "Led React Native development of Hitztar, a social and talent platform with messaging, video streaming and social features, released on Google Play and the App Store.",
+        "Built PoliceTube end to end (Jun 2025 - Jun 2026): a React Native app and a companion Next.js website.",
+        "Integrated video and streaming SDKs, push notifications and real-time messaging over WebSocket.",
+        "Profiled and fixed performance issues across many Android devices and OS versions.",
+        "Supported builds and store releases; reviewed code and mentored developers on the mobile team.",
+      ],
     },
     {
       company: "PT. Kreasinet Indo Mandiri (KBL)",
-      link: "#",
-      badges: ["Jakarta, Indonesia"],
+      link: "",
+      badges: ["Jakarta"],
       title: "React Native Developer",
       logo: Ieraone,
-      start: "January 2022",
-      end: "June 2023",
+      start: "Jan 2022",
+      end: "Jun 2023",
       description:
-        "Led development of KBL Performing Arts, an e-learning platform for performing arts. Built dual apps for students and instructors with live classes, scheduling, and progress tracking. Integrated payments and notifications. Tech: React Native, TypeScript, Redux, Video SDK.",
+        "Led development of KBL Performing Arts, an e-learning platform with student and instructor apps.",
+      highlights: [
+        "Led development of KBL Performing Arts, an e-learning platform with separate student and instructor apps.",
+        "Shipped live classes (Video SDK), scheduling, in-app payments and notifications with React Native, TypeScript and Redux.",
+      ],
     },
     {
-      company: "CUBE SOCIAL MEDIA",
-      link: "#",
-      badges: ["Jakarta, Indonesia"],
+      company: "CUBE Social Media",
+      link: "",
+      badges: [],
       title: "Freelance React Native Developer",
       logo: Ieraone,
-      start: "January 2022",
-      end: "January 2023",
+      start: "Jan 2022",
+      end: "Jan 2023",
       description:
-        "Developed a social media platform featuring real-time feeds, user interactions, and multimedia sharing. Built reusable component library and Firebase integration for chat and notifications.",
+        "Built a social feed app with Firebase chat and push notifications.",
+      highlights: [
+        "Built a social feed app with Firebase chat and push notifications.",
+      ],
     },
     {
       company: "PT. Rekayasa Aplikasi Digital",
-      link: "#",
-      badges: ["Jakarta, Indonesia"],
+      link: "",
+      badges: ["Jakarta"],
       title: "Mobile App Developer",
       logo: Ieraone,
-      start: "April 2021",
-      end: "December 2021",
+      start: "Apr 2021",
+      end: "Dec 2021",
       description:
-        "Developed client-facing mobile apps including e-commerce and delivery platforms. Implemented order tracking, payment gateways, and driver management systems. Tech: React Native, Redux, RESTful API.",
+        "Built e-commerce and delivery apps (BantuBeli marketplace, cashier and driver apps).",
+      highlights: [
+        "Built e-commerce and delivery apps (BantuBeli marketplace, cashier and driver apps) with order tracking, driver management, location and payment gateway integration, using React Native, Redux and REST APIs.",
+      ],
     },
     {
       company: "PT. Digital Integrasi Asia",
       link: "https://www.moxa.id/",
-      badges: ["Jakarta, Indonesia"],
+      badges: ["Jakarta"],
       title: "Mobile App Developer",
       logo: Ieraone,
-      start: "April 2020",
-      end: "March 2021",
+      start: "Apr 2020",
+      end: "Mar 2021",
       description:
-        "Built core fintech app features including secure authentication. Ensured compliance with banking security standards. Tech: React Native, Secure Storage, Biometric Auth.",
+        "Built Moxa, a fintech app for Astra Financial, with secure authentication and biometric login.",
+      highlights: [
+        "Built Moxa, a fintech app for Astra Financial, with secure authentication, biometric login and secure storage to meet banking security requirements.",
+      ],
     },
   ],
-  skills: [
-    "React Native",
-    "Hybrid Mobile App Development (iOS & Android)",
-    "React.js",
-    "Next.js",
-    "TypeScript",
-    "JavaScript (ES6+)",
-    "HTML5 & CSS3",
-    "Redux & Redux Toolkit",
-    "React Navigation",
-    "RESTful API Integration",
-    "GraphQL",
-    "Firebase (Auth, Database, Storage, Analytics)",
-    "State Management (Redux, Context API, Zustand)",
-    "Native Modules & Bridges",
-    "Push Notifications (FCM, APNs)",
-    "Real-time Features (WebSocket, Socket.io)",
-    "Third-party SDK Integration",
-    "Payment Gateway Integration",
-    "App Performance Optimization",
-    "Debugging & Profiling Tools",
-    "Unit Testing (Jest, React Native Testing Library)",
-    "CI/CD (GitHub Actions, Bitrise)",
-    "Git & Version Control (GitHub, GitLab, Bitbucket)",
-    "App Store Deployment (iOS App Store, Google Play, Huawei AppGallery)",
-    "UI/UX Implementation",
-    "Responsive Design",
-    "Agile/Scrum Methodologies",
-    "Code Review & Mentoring",
+  skillGroups: [
+    {
+      category: "Mobile",
+      items: [
+        "React Native (iOS, Android)",
+        "React Native New Architecture (Fabric, TurboModules)",
+        "TypeScript",
+        "JavaScript (ES6+)",
+        "React hooks",
+        "Context API",
+        "React Navigation (nested navigators, deep linking)",
+        "iOS and Android platform differences and runtime permissions (camera, location, notifications)",
+        "Native modules and bridges",
+        "Expo (prior projects)",
+        "Android Studio",
+        "Xcode",
+      ],
+    },
+    {
+      category: "State management and data",
+      items: [
+        "Redux",
+        "Redux Toolkit",
+        "Zustand",
+        "Context API",
+        "REST APIs",
+        "GraphQL",
+        "WebSocket / Socket.io",
+        "async/await",
+        "Firebase",
+      ],
+    },
+    {
+      category: "Integrations",
+      items: [
+        "Authentication",
+        "Biometric login",
+        "Secure storage",
+        "Push notifications (FCM, APNs)",
+        "Camera and video",
+        "Video streaming SDKs",
+        "Payment gateway SDKs",
+        "Location tracking",
+        "Firebase Analytics",
+      ],
+    },
+    {
+      category: "Quality and performance",
+      items: [
+        "Jest",
+        "React Native Testing Library",
+        "Debugging and crash investigation",
+        "Performance profiling (rendering, memory, startup)",
+      ],
+    },
+    {
+      category: "Build and release",
+      items: [
+        "Gradle",
+        "CocoaPods",
+        "Native project configuration",
+        "GitHub Actions",
+        "Bitrise",
+        "App signing",
+        "Google Play",
+        "App Store",
+        "Huawei AppGallery",
+      ],
+    },
+    {
+      category: "Web",
+      items: [
+        "React",
+        "Next.js",
+        "HTML5",
+        "CSS3",
+        "Responsive UI from Figma designs",
+      ],
+    },
+    {
+      category: "Tools and process",
+      items: [
+        "Git (GitHub, GitLab, Bitbucket)",
+        "Agile / Scrum",
+        "Estimation",
+        "Code review",
+        "Mentoring",
+      ],
+    },
   ],
   projects: [
     {
       title: "Hitztar",
-      techStack: [
-        "React Native",
-        "TypeScript",
-        "Redux Toolkit",
-        "Video Streaming",
-        "Real-time Chat",
-      ],
+      techStack: ["React Native", "TypeScript", "WebSocket"],
       description:
-        "Social networking platform connecting talents and entertainers with video streaming, real-time messaging, and social interactions.",
+        "Social and talent platform with messaging and video streaming.",
       logo: Ieraone,
       link: {
         label: "hitztar.com",
@@ -159,9 +243,8 @@ export const RESUME_DATA = {
     },
     {
       title: "PoliceTube",
-      techStack: ["React Native", "Next.js", "TypeScript", "Video Streaming"],
-      description:
-        "Video platform with a React Native mobile app released to the App Store and Play Store, plus a Next.js website (2025–2026).",
+      techStack: ["React Native", "Next.js"],
+      description: "Video app with a companion website.",
       logo: Ieraone,
       link: {
         label: "Google Play",
@@ -169,116 +252,36 @@ export const RESUME_DATA = {
       },
     },
     {
-      title: "IKJ Rektorat Website",
-      techStack: ["React", "Next.js", "TypeScript"],
-      description:
-        "Official website of the Rektorat of Institut Kesenian Jakarta, built as a freelance frontend project.",
-      logo: Ieraone,
-      link: {
-        label: "ikj.ac.id",
-        href: "https://ikj.ac.id/",
-      },
-    },
-    {
       title: "KBL Performing Arts",
-      techStack: [
-        "React Native",
-        "TypeScript",
-        "Video SDK",
-        "Payment Integration",
-      ],
+      techStack: ["React Native", "Redux", "Video SDK"],
       description:
-        "E-learning platform for performing arts with video courses, live classes, scheduling, and progress tracking for students.",
+        "E-learning with student and instructor apps and live classes.",
       logo: Ieraone,
     },
     {
-      title: "KBL Instructor",
-      techStack: ["React Native", "TypeScript", "Video Streaming", "Analytics"],
-      description:
-        "Instructor app for managing courses, scheduling sessions, tracking student progress, and analyzing performance metrics.",
+      title: "BantuBeli",
+      techStack: ["React Native", "Redux", "REST"],
+      description: "Marketplace, cashier and driver apps with order tracking.",
       logo: Ieraone,
     },
     {
-      title: "CUBE Social Media App",
-      techStack: [
-        "React Native",
-        "Firebase",
-        "Real-time Database",
-        "Push Notifications",
-      ],
-      description:
-        "Social media platform with real-time feeds, messaging, and multimedia sharing using Firebase.",
-      logo: Ieraone,
-    },
-    {
-      title: "Sekolahdigi",
-      techStack: [
-        "React Native",
-        "Video Player",
-        "Quiz System",
-        "Progress Tracking",
-      ],
-      description:
-        "Digital education platform with video lessons, interactive quizzes, and progress tracking.",
-      logo: Ieraone,
-    },
-    {
-      title: "BantuBeli Marketplace",
-      techStack: ["React Native", "Redux", "Payment Gateway", "Order Tracking"],
-      description:
-        "E-commerce marketplace with product catalog, shopping cart, order management, and real-time tracking.",
-      logo: Ieraone,
-    },
-    {
-      title: "BantuBeli Kasir",
-      techStack: [
-        "React Native",
-        "Offline Storage",
-        "Bluetooth Printer",
-        "Sales Analytics",
-      ],
-      description:
-        "Mobile cashier app for merchants with inventory management, transaction processing, Bluetooth receipt printing, and sales reports.",
-      logo: Ieraone,
-    },
-    {
-      title: "BantuBeli Driver",
-      techStack: [
-        "React Native",
-        "Google Maps",
-        "Real-time Tracking",
-        "Background Location",
-      ],
-      description:
-        "Delivery driver app with order management, GPS navigation, route optimization, and real-time tracking.",
-      logo: Ieraone,
-    },
-    {
-      title: "Food Dev",
-      techStack: [
-        "React Native",
-        "Cart Management",
-        "Order Tracking",
-        "Payment Integration",
-      ],
-      description:
-        "Food delivery app with menu browsing, cart management, order tracking, and payment options.",
-      logo: Ieraone,
-    },
-    {
-      title: "Moxa by Astra Financial",
-      techStack: [
-        "React Native",
-        "Secure Storage",
-        "Biometric Auth",
-        "Encryption",
-      ],
-      description:
-        "Fintech app providing digital loans, investments, and payments with bank-grade security and biometric authentication.",
+      title: "Moxa (Astra Financial)",
+      techStack: ["React Native"],
+      description: "Fintech app with biometric login and secure storage.",
       logo: Ieraone,
       link: {
         label: "moxa.id",
         href: "https://www.moxa.id/",
+      },
+    },
+    {
+      title: "ikj.ac.id",
+      techStack: ["Next.js", "React", "TypeScript"],
+      description: "Official website of the Rektorat of Institut Kesenian Jakarta.",
+      logo: Ieraone,
+      link: {
+        label: "ikj.ac.id",
+        href: "https://ikj.ac.id/",
       },
     },
   ],
@@ -310,3 +313,5 @@ export const RESUME_DATA = {
     },
   ],
 } as const;
+
+export const ALL_SKILLS = RESUME_DATA.skillGroups.flatMap((group) => group.items);
