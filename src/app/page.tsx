@@ -61,6 +61,9 @@ function SectionHeading({ children }: { children: React.ReactNode }) {
   );
 }
 
+const featuredProjects = RESUME_DATA.projects.filter((p) => p.featured);
+const otherProjects = RESUME_DATA.projects.filter((p) => !p.featured);
+
 export default function Page() {
   const contactLinks = [
     {
@@ -121,6 +124,18 @@ export default function Page() {
           </Avatar>
         </header>
 
+        <ul className="grid grid-cols-1 gap-3 sm:grid-cols-3 print:hidden">
+          {RESUME_DATA.highlights.map((item) => (
+            <li
+              key={item.value}
+              className="rounded-lg border border-border bg-secondary/40 px-4 py-3"
+            >
+              <p className="text-lg font-bold leading-tight">{item.value}</p>
+              <p className="text-sm text-muted-foreground">{item.label}</p>
+            </li>
+          ))}
+        </ul>
+
         <Section>
           <SectionHeading>Summary</SectionHeading>
           <p className="text-pretty text-foreground/90">{RESUME_DATA.summary}</p>
@@ -169,28 +184,49 @@ export default function Page() {
           ))}
         </Section>
 
-        <Section>
-          <SectionHeading>Projects</SectionHeading>
-          <ul className="grid grid-cols-1 gap-3 md:grid-cols-2 print:hidden">
-            {RESUME_DATA.projects.map((project) => (
-              <li key={project.title} className="flex">
-                <ProjectCard
-                  title={project.title}
-                  description={project.description}
-                  tags={project.techStack}
-                  link={"link" in project ? project.link.href : undefined}
-                />
-              </li>
+        <Section className="gap-y-4">
+          <SectionHeading>Selected Projects</SectionHeading>
+          <div className="space-y-3 print:hidden">
+            {featuredProjects.map((project) => (
+              <ProjectCard key={project.title} project={project} />
             ))}
-          </ul>
-          <ul className="hidden list-disc space-y-0.5 pl-5 print:block">
+            <ul className="grid grid-cols-1 gap-3 md:grid-cols-3">
+              {otherProjects.map((project) => (
+                <li key={project.title}>
+                  <ProjectCard project={project} />
+                </li>
+              ))}
+            </ul>
+            <p className="text-sm text-muted-foreground">
+              <span className="font-semibold text-foreground">
+                Also built:{" "}
+              </span>
+              {RESUME_DATA.otherApps.join(", ")}.
+            </p>
+          </div>
+          <div className="hidden space-y-2 print:block">
             {RESUME_DATA.projects.map((project) => (
-              <li key={project.title}>
-                <span className="font-semibold">{project.title}</span> -{" "}
-                {project.description} ({project.techStack.join(", ")})
-              </li>
+              <div key={project.title} className="break-inside-avoid">
+                <div className="flex items-baseline justify-between gap-x-4">
+                  <h3 className="font-semibold">
+                    {project.title} - {project.category} ({project.role})
+                  </h3>
+                  <p className="italic">{project.period}</p>
+                </div>
+                <p>
+                  {project.description} Tech: {project.techStack.join(", ")}.
+                  {project.links
+                    .filter((link) => link.label.includes("."))
+                    .map((link) => ` ${link.label}`)
+                    .join(",")}
+                </p>
+              </div>
             ))}
-          </ul>
+            <p>
+              <span className="font-semibold">Also built: </span>
+              {RESUME_DATA.otherApps.join(", ")}.
+            </p>
+          </div>
         </Section>
 
         <Section>
