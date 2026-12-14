@@ -6,18 +6,20 @@ import { RESUME_DATA, ALL_SKILLS } from "@/data/resume-data";
 import { ProjectCard } from "@/components/project-card";
 import { PortfolioGallery } from "@/components/portfolio-gallery";
 
-const SITE_URL = RESUME_DATA.personalWebsiteUrl;
+// Set personalWebsiteUrl in resume-data once the domain is final.
+const SITE_URL: string = RESUME_DATA.personalWebsiteUrl;
 
 export const metadata: Metadata = {
-  metadataBase: new URL(SITE_URL),
+  ...(SITE_URL
+    ? { metadataBase: new URL(SITE_URL), alternates: { canonical: "/" } }
+    : {}),
   title: `${RESUME_DATA.name} | ${RESUME_DATA.about}`,
   description: RESUME_DATA.summary,
   keywords: ALL_SKILLS as unknown as string[],
-  authors: [{ name: RESUME_DATA.name, url: SITE_URL }],
-  alternates: { canonical: "/" },
+  authors: [{ name: RESUME_DATA.name, ...(SITE_URL ? { url: SITE_URL } : {}) }],
   openGraph: {
     type: "profile",
-    url: SITE_URL,
+    ...(SITE_URL ? { url: SITE_URL } : {}),
     title: `${RESUME_DATA.name} | ${RESUME_DATA.about}`,
     description: RESUME_DATA.summary,
     images: [RESUME_DATA.avatarUrl],
@@ -37,7 +39,7 @@ const jsonLd = {
   jobTitle: RESUME_DATA.about,
   description: RESUME_DATA.summary,
   email: `mailto:${RESUME_DATA.contact.email}`,
-  url: SITE_URL,
+  ...(SITE_URL ? { url: SITE_URL } : {}),
   image: RESUME_DATA.avatarUrl,
   address: {
     "@type": "PostalAddress",
@@ -71,11 +73,9 @@ export default function Page() {
       value: RESUME_DATA.contact.email,
       href: `mailto:${RESUME_DATA.contact.email}`,
     },
-    {
-      label: "Portfolio",
-      value: displayUrl(SITE_URL),
-      href: SITE_URL,
-    },
+    ...(SITE_URL
+      ? [{ label: "Portfolio", value: displayUrl(SITE_URL), href: SITE_URL }]
+      : []),
     ...RESUME_DATA.contact.social.map((social) => ({
       label: social.name,
       value: displayUrl(social.url),
@@ -124,7 +124,7 @@ export default function Page() {
           </Avatar>
         </header>
 
-        <ul className="grid grid-cols-1 gap-3 sm:grid-cols-3 print:hidden">
+        <ul className="grid grid-cols-1 gap-3 print:hidden sm:grid-cols-3">
           {RESUME_DATA.highlights.map((item) => (
             <li
               key={item.value}
@@ -138,7 +138,9 @@ export default function Page() {
 
         <Section>
           <SectionHeading>Summary</SectionHeading>
-          <p className="text-pretty text-foreground/90">{RESUME_DATA.summary}</p>
+          <p className="text-pretty text-foreground/90">
+            {RESUME_DATA.summary}
+          </p>
         </Section>
 
         <Section>
@@ -263,7 +265,7 @@ export default function Page() {
 
       <CommandMenu
         links={[
-          { url: SITE_URL, title: "Portfolio" },
+          ...(SITE_URL ? [{ url: SITE_URL, title: "Portfolio" }] : []),
           ...RESUME_DATA.contact.social.map((socialMediaLink) => ({
             url: socialMediaLink.url,
             title: socialMediaLink.name,

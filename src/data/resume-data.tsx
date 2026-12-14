@@ -11,13 +11,14 @@ export const RESUME_DATA = {
   initials: "IB",
   location: "Jakarta, Indonesia",
   locationLink: "https://maps.app.goo.gl/YiRLdwRNRQtiiEvR8",
-  about: "Senior React Native Developer",
-  headline: "Senior React Native Developer | React & Next.js Frontend",
+  about: "Senior Mobile & Frontend Developer",
+  headline:
+    "Senior Mobile & Frontend Developer | React Native (iOS, Android) | React, Next.js, TypeScript",
   relocation: "Open to relocation",
   summary:
-    "Senior React Native Developer with 6+ years of experience building, maintaining and releasing production React Native apps for iOS and Android since 2020, keeping up with the platform through the New Architecture. Strong in TypeScript, JavaScript, React hooks and component design, Redux Toolkit and Context API, React Navigation and deep linking, REST API and third-party SDK integration, runtime permissions, native modules, performance optimization, testing and App Store / Google Play releases. Also builds web frontends with React and Next.js. Experienced in agile, cross-functional teams working with product owners, designers, backend engineers and QA.",
+    "Senior Mobile & Frontend Developer with 6+ years of experience since 2020, building production mobile apps with React Native for iOS and Android and web frontends with React and Next.js. At HITZTAR I led development end to end: social feeds, Shorts/Reels-style video, real-time messaging, Next.js admin dashboards, CI/CD, and releases to the App Store, Google Play and Huawei AppGallery. Strong in TypeScript, React hooks and component design, Redux Toolkit, React Navigation and deep linking, REST and GraphQL APIs, third-party SDKs, native modules, performance optimization and testing. Uses AI coding agents to ship faster, while owning architecture, code review and testing. Works well in agile, cross-functional teams with product owners, designers, backend engineers and QA. Open to both mobile and web roles.",
   avatarUrl: "https://avatars.githubusercontent.com/u/34003625?v=4",
-  personalWebsiteUrl: "https://irawan-cv.vercel.app",
+  personalWebsiteUrl: "",
   contact: {
     email: "irawanbudiarto96@gmail.com",
     social: [
@@ -72,19 +73,20 @@ export const RESUME_DATA = {
       start: "Jul 2023",
       end: "Jun 2026",
       description:
-        "Led React Native development of Hitztar and built PoliceTube (React Native app and Next.js website).",
+        "Led end-to-end development of Hitztar and PoliceTube across mobile and web.",
       highlights: [
-        "Led React Native development of Hitztar, a social and talent platform with messaging, video streaming and social features, released on Google Play and the App Store.",
+        "Led end-to-end development of multiple social and media apps, including Hitztar (social and talent platform) and PoliceTube, with dynamic social feeds, Shorts/Reels-style video, video streaming and real-time messaging.",
         "Built PoliceTube end to end (Jun 2025 - Jun 2026): a React Native app and a companion Next.js website.",
-        "Integrated video and streaming SDKs, push notifications and real-time messaging over WebSocket.",
-        "Profiled and fixed performance issues across many Android devices and OS versions.",
-        "Supported builds and store releases; reviewed code and mentored developers on the mobile team.",
+        "Implemented content scheduling, audience behavior analytics and real-time message management.",
+        "Improved app responsiveness and media rendering for smooth video playback across many Android devices and OS versions.",
+        "Built Next.js admin dashboards and set up CI/CD with GitHub Actions, deploying to VPS (Linux, Nginx).",
+        "Owned the release cycle and code signing for the App Store, Google Play and Huawei AppGallery (HMS); reviewed code and mentored developers.",
       ],
     },
     {
       company: "PT. Kreasinet Indo Mandiri (KBL)",
       link: "",
-      badges: ["Jakarta"],
+      badges: ["Remote"],
       title: "React Native Developer",
       logo: Ieraone,
       start: "Jan 2022",
@@ -93,7 +95,8 @@ export const RESUME_DATA = {
         "Led development of KBL Performing Arts, an e-learning platform with student and instructor apps.",
       highlights: [
         "Led development of KBL Performing Arts, an e-learning platform with separate student and instructor apps.",
-        "Shipped live classes (Video SDK), scheduling, in-app payments and notifications with React Native, TypeScript and Redux.",
+        "Shipped live classes (Video SDK), scheduling, in-app payments and notifications with React Native, TypeScript, Redux and a Firebase back end.",
+        "Released the apps to the App Store and Google Play.",
       ],
     },
     {
@@ -114,7 +117,7 @@ export const RESUME_DATA = {
       company: "PT. Rekayasa Aplikasi Digital",
       link: "",
       badges: ["Jakarta"],
-      title: "Mobile App Developer",
+      title: "React Native Developer",
       logo: Ieraone,
       start: "Apr 2021",
       end: "Dec 2021",
@@ -128,7 +131,7 @@ export const RESUME_DATA = {
       company: "PT. Digital Integrasi Asia",
       link: "https://www.moxa.id/",
       badges: ["Jakarta"],
-      title: "Mobile App Developer",
+      title: "React Native Developer",
       logo: Ieraone,
       start: "Apr 2020",
       end: "Mar 2021",
@@ -190,6 +193,7 @@ export const RESUME_DATA = {
       items: [
         "Jest",
         "React Native Testing Library",
+        "ESLint",
         "Debugging and crash investigation",
         "Performance profiling (rendering, memory, startup)",
       ],
@@ -200,12 +204,13 @@ export const RESUME_DATA = {
         "Gradle",
         "CocoaPods",
         "Native project configuration",
-        "GitHub Actions",
+        "CI/CD with GitHub Actions",
         "Bitrise",
         "App signing",
         "Google Play",
         "App Store",
-        "Huawei AppGallery",
+        "Huawei AppGallery (HMS)",
+        "VPS deployment (Linux, Nginx)",
       ],
     },
     {
@@ -215,7 +220,17 @@ export const RESUME_DATA = {
         "Next.js",
         "HTML5",
         "CSS3",
+        "Admin dashboards",
         "Responsive UI from Figma designs",
+      ],
+    },
+    {
+      category: "AI-assisted development",
+      items: [
+        "AI coding agents",
+        "Agentic coding workflows",
+        "Prompt and spec writing",
+        "Reviewing and testing AI-generated code",
       ],
     },
     {
@@ -230,27 +245,35 @@ export const RESUME_DATA = {
     },
   ],
   highlights: [
-    { value: "6+ years", label: "Building production React Native apps" },
+    { value: "6+ years", label: "Shipping production apps since 2020" },
     { value: "10+ apps", label: "Fintech, e-commerce, e-learning, media" },
-    { value: "iOS, Android, Web", label: "App Store, Google Play, Next.js" },
+    { value: "Mobile + Web", label: "React Native, React, Next.js" },
   ],
   projects: [
     {
       title: "Hitztar",
       category: "Social and talent platform",
-      role: "Lead React Native Developer",
+      role: "Lead Mobile Developer",
       company: "HITZTAR",
       period: "2023 - 2026",
-      platforms: ["iOS", "Android"],
+      platforms: ["iOS", "Android", "Web admin"],
       featured: true,
       description:
         "Social platform that connects talents and entertainers, with messaging, video streaming and social features.",
       highlights: [
-        "Led React Native development from app structure to store release.",
+        "Led development from app structure to store release on the App Store, Google Play and Huawei AppGallery.",
+        "Built social feeds, Shorts/Reels-style video, content scheduling and audience analytics.",
         "Integrated video streaming SDKs, push notifications and real-time chat over WebSocket.",
-        "Profiled and fixed performance issues across many Android devices and OS versions.",
+        "Built Next.js admin dashboards with CI/CD to a Linux/Nginx VPS.",
       ],
-      techStack: ["React Native", "TypeScript", "Redux Toolkit", "WebSocket", "Firebase"],
+      techStack: [
+        "React Native",
+        "TypeScript",
+        "Redux Toolkit",
+        "WebSocket",
+        "Firebase",
+        "Next.js",
+      ],
       links: [{ label: "hitztar.com", href: "https://hitztar.com/" }],
     },
     {
@@ -310,7 +333,7 @@ export const RESUME_DATA = {
     {
       title: "BantuBeli",
       category: "E-commerce and delivery",
-      role: "Mobile App Developer",
+      role: "React Native Developer",
       company: "Rekayasa Aplikasi Digital",
       period: "2021",
       platforms: ["Android", "iOS"],
@@ -324,7 +347,7 @@ export const RESUME_DATA = {
     {
       title: "Moxa by Astra Financial",
       category: "Fintech",
-      role: "Mobile App Developer",
+      role: "React Native Developer",
       company: "Digital Integrasi Asia",
       period: "2020 - 2021",
       platforms: ["iOS", "Android"],
@@ -372,4 +395,6 @@ export const RESUME_DATA = {
   ],
 } as const;
 
-export const ALL_SKILLS = RESUME_DATA.skillGroups.flatMap((group) => group.items);
+export const ALL_SKILLS = RESUME_DATA.skillGroups.flatMap(
+  (group) => group.items,
+);

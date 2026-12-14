@@ -6,9 +6,9 @@ import "./globals.css";
 import React from "react";
 
 export const metadata: Metadata = {
-  title: "Irawan Budiarto | Senior React Native Developer",
+  title: "Irawan Budiarto | Senior Mobile & Frontend Developer",
   description:
-    "Senior React Native Developer with 6+ years of experience building iOS and Android apps, plus React and Next.js web frontends.",
+    "Senior Mobile & Frontend Developer with 6+ years of experience since 2020: React Native apps for iOS and Android, and React / Next.js web frontends.",
 };
 
 // If loading a variable font, you don't need to specify the font weight
